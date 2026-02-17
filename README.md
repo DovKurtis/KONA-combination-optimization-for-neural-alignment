@@ -1,4 +1,4 @@
-Interactive Visualization: https://yourname.github.io/yourrepo/
+Interactive Visualization: [https://yourname.github.io/yourrepo/](https://dovkurtis.github.io/KONA-combination-optimization-for-neural-alignment/)
 
 python -m scripts.kona.__main__
 
