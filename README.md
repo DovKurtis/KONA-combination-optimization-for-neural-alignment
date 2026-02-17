@@ -1,3 +1,5 @@
+Interactive Visualization: https://yourname.github.io/yourrepo/
+
 python -m scripts.kona.__main__
 
 # Simulation-based diagnostic probe for neural drift sources using alignment behavior
