@@ -10,6 +10,8 @@ This repo is a small testbed for diagnosing **which drift sources are distinguis
 
 In long-term neural recording / BCI settings, decoding degrades over days due to drift (electrode shift, neural reorganization, timing shifts, channel mixing, dropout, etc.). A practical question is: **from the way different alignment methods help or fail, can we infer what kind of drift is present?**
 
+Long-Term Goal: Build an open source tool for BCI companies to test participant data for the optimal alignment method. Suspected-source labels (i.e. micromotion, impedance, plasticity) will be entered manually with % certainty. Long term, companies can adapt the tool for device configurations and individual participants. 
+
 This project tests that question in a controlled simulation.
 
 ## What this is
