@@ -1,4 +1,4 @@
-Interactive Visualization: https://dovkurtis.github.io/KONA-combination-optimization-for-neural-alignment/
+Interactive Visualization: https://dovkurtis.github.io/KONA-prototype/
 
 python -m scripts.kona.__main__
 
